@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Right Structure</title>
+    <style>
+        /* * {
+            margin: 0;
+            padding: 0;
+        } */
+
+        .container {
+            border: 2px solid seagreen;
+
+            /* display: flex; */
+
+        }
+
+        #section1 {
+            border: 2px solid green;
+        }
+
+        #nav1 {
+            display: flex;
+            /* flex-flow: row; */
+        }
+
+        #navul {
+            display: flex;
+            list-style: none;
+            border: 2px solid blue;
+            justify-content: space-evenly;
+
+
+        }
+
+        .listitems {
+            width: 50%;
+
+
+        }
+
+        .logo {
+            /* justify-content: center; */
+            justify-items: center;
+            border: 2px solid black;
+            width: 50%;
+            /* justify-content: space-between; */
+        }
+
+
+        #nav2 {
+            display: flex;
+        }
+
+        .text {
+            justify-items: center;
+            border: 2px solid rgb(160, 12, 12);
+            width: 50%;
+        }
+
+        .singlebox {
+            align-content: center;
+            /* align-items: center; */
+            /* justify-content: center; */
+            /* justify-items: center; */
+
+            border: 2px solid royalblue;
+            width: 50%;
+            /* align-items: center; */
+            /* justify-content: center; */
+
+        }
+
+        #section2 {
+            /* display: flex; */
+            border: 2px solid yellow;
+            margin-top: 18px;
+        }
+
+        .boxes {
+
+            display: flex;
+            flex-flow: row wrap;
+            gap: 20px;
+
+            justify-content: center;
+            margin-bottom: 20px;
+
+        }
+
+        .box {
+            border: 2px solid salmon;
+            width: 25%;
+            text-align: center;
+
+            /* justify-content: center;
+            justify-items: center;
+            align-items: center;
+            align-content: center;
+            align-self: center; */
+            /* margin: auto; */
+
+
+        }
+
+        .pre_footer {
+            border: 2px solid magenta;
+            width: 50%;
+            margin: auto;
+        }
+
+        #section3 {
+            border: 2px solid orange;
+            margin-top: 19px;
+        }
+
+
+
+        .footer {
+            display: flex;
+            border: 2px solid saddlebrown;
+        }
+
+        #footerul {
+            /* border: 2px solid saddlebrown; */
+
+            display: flex;
+            list-style: none;
+            justify-content: space-evenly;
+
+        }
+
+        .listitems_footer {
+            width: 50%;
+        }
+
+
+        .copyright {
+            border: 2px solid saddlebrown;
+            width: 50%;
+            justify-content: flex-end;
+            /* justify-items: end; */
+            /* text-justify: newspaper; */
+            /* align-items: end; */
+            /* align-self: center; */
+            /* align-content: end; */
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="section1" class="section">
+
+            <div id="nav1" class="nav">
+                <div class="logo">
+                    <h2>LOGO</h2>
+                </div>
+                <div class="listitems">
+                    <ul id="navul">
+                        <li>home</li>
+                        <li>about</li>
+                        <li>contact</li>
+                        <li>queries</li>
+                        <li>Projects</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="nav2" class="nav">
+                <div class="text">
+                    <h3>Text</h3>
+                    <p>Lorem ipsum dolor Lorem ipsum dolor sit amet. sit amet.</p>
+                </div>
+                <div class="singlebox">
+                    <div class="boxcontent">
+                        Lorem ipsum dolor sit Lorem ipsum dolor sit amet.amet.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="section2" class="section">
+
+            <div class="boxes">
+                <div class="box">box1 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident,
+                    fugiat? alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+                <div class="box">box2 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident,
+                    fugiat? alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+                <div class="box">box3 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident,
+                    fugiat? Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+                <div class="box">box4 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident,
+                    fugiat? alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+                <div class="box">box5 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident,
+                    fugiat? Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+                <div class="box">box6 Lorem ipsum dolor Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex
+                    tempora voluptates nobis culpa alias facere aliquam veniam ratione ipsam ducimus? sit, amet
+                    consectetur adipisicing elit. Error reiciendis
+                    explicabo magni dolores totam dolore facilis, repellat expedita alias repellendus!</div>
+            </div>
+            <div class="pre_footer">
+                Twitter feed
+            </div>
+        </div>
+        <div id="section3" class="section">
+            <div class="footer">
+                <div class="listitems_footer">
+                    <ul id="footerul">
+                        <li>link1</li>
+                        <li>link2</li>
+                        <li>link3</li>
+                        <li>link4</li>
+                        <li>link5</li>
+                        <li>link6</li>
+                    </ul>
+                </div>
+                <div class="copyright">
+                    CopyRight
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>
